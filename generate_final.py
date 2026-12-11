@@ -1,7 +1,7 @@
 import json
 import os
 
-js_path = '/Users/danghong/Documents/Exam Runners/website/js/practice_bank.js'
+js_path = '/Users/danghong/Documents/others/exam-runners/website/js/practice_bank.js'
 with open(js_path, 'r', encoding='utf-8') as f:
     content = f.read()
     json_str = content.split('const PRACTICE_BANK = ')[1].strip().rstrip(';')

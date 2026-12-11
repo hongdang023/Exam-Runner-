@@ -398,7 +398,7 @@ PRACTICE_BANK = {
 }
 
 # Write to file
-output_path = '/Users/danghong/Documents/Exam Runners/website/js/practice_bank.js'
+output_path = '/Users/danghong/Documents/others/exam-runners/website/js/practice_bank.js'
 with open(output_path, 'w', encoding='utf-8') as f:
     f.write('// AUTO-GENERATED PRACTICE BANK v2.0 — Chuẩn DAC A5.D\n')
     f.write('// Vòng 1: ≥5 câu Multiple Choice | Vòng 2: ≥10 câu (Cloze + Error ID) | Vòng 3: ≥5 câu (Transformation + Communication)\n')

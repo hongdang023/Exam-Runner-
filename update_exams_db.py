@@ -1,7 +1,7 @@
 import re
 import json
 
-db_path = '/Users/danghong/Documents/Exam Runners/website/js/exams_db.js'
+db_path = '/Users/danghong/Documents/others/exam-runners/website/js/exams_db.js'
 
 new_timeline_js = """    grammarTimeline: [
         {

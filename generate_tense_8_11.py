@@ -1,6 +1,6 @@
 import json
 
-with open('/Users/danghong/Documents/Exam Runners/website/js/practice_bank.js', 'r', encoding='utf-8') as f:
+with open('/Users/danghong/Documents/others/exam-runners/website/js/practice_bank.js', 'r', encoding='utf-8') as f:
     content = f.read()
 idx = content.index('const PRACTICE_BANK = ') + len('const PRACTICE_BANK = ')
 end_idx = content.rindex('};') + 1
@@ -384,7 +384,7 @@ for k in ["tense_8","tense_9","tense_10","tense_11"]:
     v = PRACTICE_BANK[k]
     print(f"  {k}: R1={len(v['round1'])}, R2={len(v['round2'])}, R3={len(v['round3'])}")
 
-output_path = '/Users/danghong/Documents/Exam Runners/website/js/practice_bank.js'
+output_path = '/Users/danghong/Documents/others/exam-runners/website/js/practice_bank.js'
 with open(output_path, 'w', encoding='utf-8') as f:
     f.write('// AUTO-GENERATED PRACTICE BANK v2.0 — Chuẩn DAC A5.D\n')
     f.write('// Vòng 1: ≥5 câu Multiple Choice | Vòng 2: ≥10 câu (Cloze+Error ID) | Vòng 3: ≥5 câu (Transform+Comm)\n')

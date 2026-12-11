@@ -112,5 +112,5 @@ practice_bank["tense_1"] = {
 
 js_content = f"const PRACTICE_BANK = {json.dumps(practice_bank, indent=4, ensure_ascii=False)};"
 
-with open('/Users/danghong/Documents/Exam Runners/website/js/practice_bank.js', 'w', encoding='utf-8') as f:
+with open('/Users/danghong/Documents/others/exam-runners/website/js/practice_bank.js', 'w', encoding='utf-8') as f:
     f.write(js_content)
